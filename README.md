@@ -8,6 +8,8 @@
 > Windows 免安装桌面软件。用真实的 MT4 历史数据做**逐根回放**，多周期联动看盘，手动模拟买卖，
 > 练「入场、加仓、保本、减仓、离场」的手感——**不需要真钱冒险！就能锻炼交易技能**。
 
+**国内访问慢？** 也可以用 Gitee 镜像：<https://gitee.com/htsa66/multi-timeframe-replay-pro>（附件按 Gitee 规则拆成了分卷，见下方下载说明）
+
 ![主界面](screenshots/app.jpg)
 
 ## 功能
@@ -31,15 +33,17 @@
 
 ## 下载与安装（Windows 10 / 11 · 64 位）
 
-绿色版免安装，**一个 zip 解压即用**：
+绿色版免安装，解压即用：
 
-1. 到 [Releases](../../releases/latest) 下载 **`MTFR-Pro-x.y.z-win64.zip`**（约 152 MB）
+1. 到 [Releases](../../releases/latest) 下载安装包（约 152 MB）：
+   - **GitHub**：一个文件 `MTFR-Pro-x.y.z-win64.zip`，直接解压
+   - **Gitee 镜像**：因为 Gitee 单个附件上限 100 MB，同一个包被拆成两卷 —— 下载 `MTFR-Pro-x.y.z-win64.zip.001`、`MTFR-Pro-x.y.z-win64.zip.002` 和 `merge-and-extract.cmd`，**三个文件放进同一个空文件夹，双击 `merge-and-extract.cmd`**，它会自动合并并解压
 2. 解压出 `MTFR-Pro` 文件夹
 3. 双击文件夹里的 **`多周期复盘.exe`** 即可（不用安装，可拷到 U 盘）
 
 ### 历史数据
 
-- 想立刻上手：下载 [示例数据 Release](../../releases/tag/data-v1) 里的 `MTFR-data-XAUUSD-EURUSD.zip`（约 184 MB），
+- 想立刻上手：下载 [示例数据 Release](../../releases/tag/data-v1) 里的数据包（约 184 MB；GitHub 是 `MTFR-data-XAUUSD-EURUSD.zip` 单文件，Gitee 是 `.zip.001` / `.zip.002` 两卷 + `merge-and-extract.cmd`），
   解压后把 `XAUUSD1.hst`、`EURUSD1.hst` 放进 `MTFR-Pro\resources\app\data\`，
   重启软件即可在内置数据下拉框里选到。
 - 用自己的数据：MT4 的 **1 分钟 `.hst`**（或 BIN 格式）直接「导入 1 分钟数据」，第一次导入会建立解析缓存，之后秒开。
