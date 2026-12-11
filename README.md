@@ -1,4 +1,4 @@
-# 多周期复盘 Pro · 外汇历史行情复盘训练软件
+# 多周期同时复盘 Pro · 外汇历史行情复盘训练软件
 <p align="center">
   <a href="https://github.com/chinaliyue/multi-timeframe-replay-pro"><img src="repo-qr.png" width="200" alt="扫码打开 GitHub 仓库"></a>
   <br>
