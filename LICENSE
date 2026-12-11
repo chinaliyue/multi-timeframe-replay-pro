@@ -1,0 +1,40 @@
+Proprietary License — All Rights Reserved
+专有许可 — 保留所有权利
+
+Copyright (c) 2026 chinaliyue. All rights reserved.
+版权所有 (c) 2026 chinaliyue。保留所有权利。
+
+本仓库中的源代码、文档、界面设计、图片与任何其它内容（以下统称“本软件”）均为其权利人的专有财产。
+未经权利人**事先书面授权**，任何人不得：
+  1. 复制、转载、镜像或分发本软件（含源代码与编译产物）的全部或任何部分；
+  2. 修改、改编、翻译、反向工程、反编译或创建衍生作品；
+  3. 将本软件用于任何商业用途（含内部商业运营、SaaS / 托管服务、二次销售）；
+  4. 再许可、出租、出售、转让本软件或其任何权利。
+
+本软件仅限权利人本人使用。
+
+免责声明：本软件按“现状”提供，不附带任何明示或默示的担保，包括但不限于适销性、特定用途适用性与不侵权的担保。
+在任何情况下，作者或权利人不对因使用或无法使用本软件而产生的任何索赔、损害或其它责任承担责任。
+本软件为历史行情复盘训练工具，所有成交均为模拟，不构成任何投资建议。
+
+如需授权，请联系权利人（GitHub: @chinaliyue）。
+
+---
+
+All source code, documentation, UI designs, assets and any other content in this
+repository (the "Software") are the proprietary property of the copyright holder.
+
+No part of the Software may be copied, reproduced, mirrored, distributed,
+modified, adapted, translated, reverse-engineered, decompiled, sublicensed,
+rented, sold, transferred, or used for any commercial purpose without the prior
+written permission of the copyright holder. The Software is licensed for the
+copyright holder's own use only.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN
+AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+For licensing requests, contact the copyright holder (GitHub: @chinaliyue).
