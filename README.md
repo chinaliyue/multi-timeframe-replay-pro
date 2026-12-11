@@ -31,21 +31,17 @@
 
 ## 下载与安装（Windows 10 / 11 · 64 位）
 
-绿色版免安装，解压即用。GitHub 单文件上限导致安装包按 20 MB 分卷，**需要合并**：
+绿色版免安装，**一个 zip 解压即用**：
 
-1. 到 [Releases](../../releases/latest) 下载全部 `MTFR-Pro-x.y.z-win64.zip.001 … 00N`
-   以及 `merge-and-extract.cmd`
-2. 把它们放在**同一个文件夹**里（比如 `D:\MTFR\`）
-3. 双击 `merge-and-extract.cmd`：自动合并分卷、解压出 `MTFR-Pro` 文件夹
-4. 进文件夹双击 **`多周期复盘.exe`** 即可（不用安装，可拷到 U 盘）
-
-> 想自己动手合并：`copy /b MTFR-Pro-x.y.z-win64.zip.001 + ... + MTFR-Pro-x.y.z-win64.zip.005 out.zip`
-> 然后用任意解压工具解开。
+1. 到 [Releases](../../releases/latest) 下载 **`MTFR-Pro-x.y.z-win64.zip`**（约 152 MB）
+2. 解压出 `MTFR-Pro` 文件夹
+3. 双击文件夹里的 **`多周期复盘.exe`** 即可（不用安装，可拷到 U 盘）
 
 ### 历史数据
 
-- 想立刻上手：下载 [示例数据](../../releases) 附件（`MTFR-data-...`，XAUUSD / EURUSD 的 1 分钟数据），
-  解压后把 `.hst` 文件放进软件目录的 `resources\app\data\` 里，重启软件即可在内置数据下拉框里选到。
+- 想立刻上手：下载 [示例数据 Release](../../releases/tag/data-v1) 里的 `MTFR-data-XAUUSD-EURUSD.zip`（约 184 MB），
+  解压后把 `XAUUSD1.hst`、`EURUSD1.hst` 放进 `MTFR-Pro\resources\app\data\`，
+  重启软件即可在内置数据下拉框里选到。
 - 用自己的数据：MT4 的 **1 分钟 `.hst`**（或 BIN 格式）直接「导入 1 分钟数据」，第一次导入会建立解析缓存，之后秒开。
 
 ## 使用步骤
