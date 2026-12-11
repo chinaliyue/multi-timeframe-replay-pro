@@ -1,8 +1,10 @@
 # 多周期同时复盘 Pro · 外汇历史行情复盘训练软件
 <p align="center">
-  <a href="https://github.com/chinaliyue/multi-timeframe-replay-pro"><img src="repo-qr.png" width="200" alt="扫码打开 GitHub 仓库"></a>
+  <a href="https://github.com/chinaliyue/multi-timeframe-replay-pro"><img src="repo-qr.png" width="160" alt="扫码打开 GitHub 仓库"></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://gitee.com/htsa66/multi-timeframe-replay-pro"><img src="repo-qr-gitee.png" width="160" alt="扫码打开 Gitee 镜像"></a>
   <br>
-  <sub>手机扫码直接打开本仓库 · 转发给朋友最省事</sub>
+  <sub>左：GitHub 仓库 &nbsp;|&nbsp; 右：Gitee 镜像（国内访问更快）· 手机扫码直接打开，转发给朋友最省事</sub>
 </p>
 
 > Windows 免安装桌面软件。用真实的 MT4 历史数据做**逐根回放**，多周期联动看盘，手动模拟买卖，
