@@ -10,7 +10,7 @@
 > Windows 免安装桌面软件。用真实的 MT4 历史数据做**逐根回放**，多周期联动看盘，手动模拟买卖，
 > 练「入场、加仓、保本、减仓、离场」的手感——**不需要真钱冒险！就能锻炼交易技能**。
 
-**国内访问慢？** 也可以用 Gitee 镜像：<https://gitee.com/htsa66/multi-timeframe-replay-pro>（附件按 Gitee 规则拆成了分卷，见下方下载说明）
+
 
 ![主界面](screenshots/app.jpg)
 
