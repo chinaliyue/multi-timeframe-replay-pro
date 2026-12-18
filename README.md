@@ -1,16 +1,17 @@
 # 多周期同时复盘 Pro · 外汇历史行情复盘训练软件
+
 <p align="center">
-  <a href="https://github.com/chinaliyue/multi-timeframe-replay-pro"><img src="repo-qr.png" width="160" alt="扫码打开 GitHub 仓库"></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://gitee.com/htsa66/multi-timeframe-replay-pro"><img src="repo-qr-gitee.png" width="160" alt="扫码打开 Gitee 镜像"></a>
+  <b>简体中文</b> &nbsp;·&nbsp; <a href="README.en.md">English</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/chinaliyue/multi-timeframe-replay-pro"><img src="repo-qr.png" width="160" alt="扫码打开仓库"></a>
   <br>
-  <sub>左：GitHub 仓库 &nbsp;|&nbsp; 右：Gitee 镜像（国内访问更快）· 手机扫码直接打开，转发给朋友最省事</sub>
+  <sub>手机扫码直接打开仓库，转发给朋友最省事</sub>
 </p>
 
 > Windows 免安装桌面软件。用真实的 MT4 历史数据做**逐根回放**，多周期联动看盘，手动模拟买卖，
 > 练「入场、加仓、保本、减仓、离场」的手感——**不需要真钱冒险！就能锻炼交易技能**。
-
-
 
 ![主界面](screenshots/app.jpg)
 
@@ -20,9 +21,11 @@
 |---|---|
 | **逐根回放** | 1 分钟数据为底，按真实时间推进；播放 / 暂停 / 单步 / 十步 / 跳到指定时间 |
 | **多周期联动** | 主图大周期 + 副图小周期同时推进，周期可自由切换（M1~W1），也可切单图专注重放 |
-| **技术指标** | MA、三线 MA、布林带、RSI；参数与颜色都能调，配置自动记住 |
+| **技术指标** | MA、三线 MA、布林带、RSI、鳄鱼线、MACD、成交量；参数与颜色都能调，配置自动记住 |
+| **图表挂单** | 右键任意价位挂 Buy/Sell Limit、Buy/Sell Stop，回放推进时逐根扫描穿越自动成交 |
 | **模拟成交** | 买/卖、加仓、保本、反向、平 30%/50%/平盈、全平，快捷键 `W S D C F Z X A`，单手也能练 |
-| **持仓管理** | 每单独立止损止盈、实时浮盈、双击平单；持仓价格线直接画在图上 |
+| **持仓管理** | 每单独立止损止盈、实时浮盈、双击持仓行或**双击图上入场线**平单 |
+| **保证金** | 默认杠杆 500:1，实时显示已用 / 可用保证金与保证金比例，低于 50% 自动强制平仓 |
 | **交易统计** | 净值、收益率、净利润、最大回撤、胜率、盈利因子、盈亏比、总交易、平均/最大盈亏… |
 | **成交记录** | 逐笔明细（方向/开仓/平仓/方式/盈亏），虚拟滚动，几万笔也不卡 |
 | **净值曲线** | 随成交实时更新，可拖拽调整高度 |
@@ -37,15 +40,13 @@
 
 绿色版免安装，解压即用：
 
-1. 到 [Releases](../../releases/latest) 下载安装包（约 152 MB）：
-   - **GitHub**：一个文件 `MTFR-Pro-x.y.z-win64.zip`，直接解压
-   - **Gitee 镜像**：因为 Gitee 单个附件上限 100 MB，同一个包被拆成两卷 —— 下载 `MTFR-Pro-x.y.z-win64.zip.001`、`MTFR-Pro-x.y.z-win64.zip.002` 和 `merge-and-extract.cmd`，**三个文件放进同一个空文件夹，双击 `merge-and-extract.cmd`**，它会自动合并并解压
+1. 到 [Releases](../../releases/latest) 下载安装包（约 152 MB）：一个 `MTFR-Pro-x.y.z-win64.zip` 文件，直接解压
 2. 解压出 `MTFR-Pro` 文件夹
 3. 双击文件夹里的 **`多周期复盘.exe`** 即可（不用安装，可拷到 U 盘）
 
 ### 历史数据
 
-- 想立刻上手：下载 [示例数据 Release](../../releases/tag/data-v1) 里的数据包（约 184 MB；GitHub 是 `MTFR-data-XAUUSD-EURUSD.zip` 单文件，Gitee 是 `.zip.001` / `.zip.002` 两卷 + `merge-and-extract.cmd`），
+- 想立刻上手：下载 [示例数据 Release](../../releases/tag/data-v1) 里的 `MTFR-data-XAUUSD-EURUSD.zip`（约 184 MB），
   解压后把 `XAUUSD1.hst`、`EURUSD1.hst` 放进 `MTFR-Pro\resources\app\data\`，
   重启软件即可在内置数据下拉框里选到。
 - 用自己的数据：MT4 的 **1 分钟 `.hst`**（或 BIN 格式）直接「导入 1 分钟数据」，第一次导入会建立解析缓存，之后秒开。
@@ -55,7 +56,7 @@
 1. 导入 1 分钟数据（或从下拉框选内置数据）
 2. 设复盘起点（默认 2010-01-01），点「开始 / 跳到该时间」
 3. 空格播放，`W` 买 `S` 卖，`D` 保本，`A` 全平；需要看细节就单步
-4. 右侧实时看持仓浮盈、交易统计、成交记录
+4. 右侧实时看持仓浮盈、保证金、交易统计、成交记录
 5. 复盘结束点「导出报告」，保存 HTML/PDF 复盘总结
 
 ### 快捷键
